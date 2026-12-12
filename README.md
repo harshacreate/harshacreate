@@ -1,15 +1,25 @@
-# Harsha Malepati
+Harsha Malepati
+===============
 
-I’m a final-year computer science student focused on cybersecurity. I build tools that help people understand why a message looks suspicious or what triggered a security alert.
+I’m a final-year cybersecurity student at Hindustan Institute of Technology and Science in Chennai. I build Python tools that help explain security alerts and test how web applications handle access requests.
 
-## Projects and skills
+Final year project
+------------------
 
-| Project | What I built | Skills |
-| --- | --- | --- |
-| [PhishLens](https://github.com/harshacreate/PhishLens) | Checks links and email text for signs of phishing and explains each warning. | Python, phishing analysis |
-| [ThreatScope](https://github.com/harshacreate/ThreatScope) | Reads sample logs and network traffic, then shows the evidence behind each alert. | Log analysis, network traffic analysis, MITRE ATT&CK |
-| [NeuralEdge-IDS](https://github.com/harshacreate/NeuralEdge-IDS) | Compares two ways to train an IoT threat detector on simulated traffic and tests how it handles changes in normal traffic. | Python, machine learning, model evaluation |
-| [AuthMatrix-Veritas](https://github.com/harshacreate/AuthMatrix-Veritas) | Checks whether sample APIs allow the right requests and reject the wrong ones. | API security, access control testing |
-| [CryptoGuard](https://github.com/harshacreate/CryptoGuard) | Checks password strength, encrypts files locally, and compares ways to store passwords. | File encryption, password security |
+[AIHPRA](https://github.com/harshacreate/AIHPRA) checks web security findings against HTTP responses. It compares releases and keeps a finding open when a page disappears before a fix can be verified.
 
-[Portfolio](https://harshacreate.github.io/harshacreate/) · [LinkedIn](https://www.linkedin.com/in/harsha-malepati-b2574a28a/)
+Security projects
+-----------------
+
+- [ThreatScope](https://github.com/harshacreate/ThreatScope) traces alerts back to events in sample logs and network traffic.
+- [PhishLens](https://github.com/harshacreate/PhishLens) explains which parts of a link or email suggest phishing.
+- [AuthMatrix-Veritas](https://github.com/harshacreate/AuthMatrix-Veritas) checks whether sample APIs allow valid requests and reject unauthorized ones.
+- [NeuralEdge-IDS](https://github.com/harshacreate/NeuralEdge-IDS) compares centralized and federated training on simulated device traffic.
+- [CryptoGuard](https://github.com/harshacreate/CryptoGuard) checks password strength and encrypts files locally.
+
+Developer tools
+---------------
+
+[Dev Utils Toolkit](https://github.com/harshacreate/dev-utils-toolkit) calculates file checksums and verifies downloads from the command line.
+
+[Portfolio](https://harshacreate.github.io/harshacreate/) · [LinkedIn](https://www.linkedin.com/in/harshamalepati/)
