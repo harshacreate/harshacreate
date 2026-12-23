@@ -10,7 +10,7 @@ AIHPRA · Final-year research
 
 I presented **AIHPRA: Evidence-Led Multi-Agent Assessment for Web Application Security** as first author at ICSACS 2026 (paper 246). Accepted for the proceedings, publication pending. In 45 constructed comparisons, the method identified 8 of 9 genuine repairs and deferred judgment on 20 cases, including the remaining repair.
 
-[Try the sample report](https://aihpra.pages.dev/#report) · [Watch the three-minute walkthrough](https://harshacreate.github.io/harshacreate/#research) · [Study and limitations](https://github.com/harshacreate/AIHPRA/blob/main/RESEARCH_NOTE.md)
+[Try the sample report](https://aihpra.pages.dev/#report) · [Watch the three-minute walkthrough](https://harshacreate.github.io/harshacreate/#research) · [Study overview and limitations](https://harshacreate.github.io/harshacreate/aihpra/) · [Research note](https://github.com/harshacreate/AIHPRA/blob/main/RESEARCH_NOTE.md)
 
 Security projects
 -----------------

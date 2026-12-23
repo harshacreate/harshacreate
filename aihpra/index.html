@@ -1,0 +1,204 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AIHPRA research | What counts as a verified fix?</title><meta name="description" content="Harsha S. Malepati presents the ICSACS 2026 study of 45 response pairs, a release comparison walkthrough and a separate synthetic pilot.">
+  <meta property="og:site_name" content="AIHPRA">
+  <link rel="canonical" href="https://harshacreate.github.io/harshacreate/aihpra/"><meta property="og:url" content="https://harshacreate.github.io/harshacreate/aihpra/">
+  <meta property="og:type" content="website"><meta property="og:title" content="AIHPRA research | What counts as a verified fix?"><meta property="og:description" content="Harsha S. Malepati presents the ICSACS 2026 study of 45 response pairs, a release comparison walkthrough and a separate synthetic pilot.">
+  <meta property="og:image" content="https://harshacreate.github.io/harshacreate/aihpra/preview.png"><meta property="og:image:alt" content="AIHPRA website review with a blue glass shield and check mark.">
+  <meta name="twitter:card" content="summary_large_image"><link rel="icon" type="image/svg+xml" href="mark.svg">
+  <link rel="preload" href="manrope.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="study.css"></head>
+  <body><a class="skip" href="#main">Skip to content</a>
+  <header><div class="top wrap"><a class="brand" href="#main"><img width="34" height="34" src="mark.svg" alt="">AIHPRA</a>
+  <nav aria-label="Main"><a href="#method">Method</a><a href="#paper">Results</a><a href="#watch">Video</a><a href="#pilot">Pilot</a><a class="nav-long" href="#author">Contribution</a></nav>
+  <a class="back-link" href="../">Portfolio</a></div></header>
+  <main id="main" tabindex="-1"><article class="study wrap">
+  <div class="study-intro">
+    <p class="eyebrow">Web security research &nbsp; / &nbsp; ICSACS 2026</p>
+    <h1>When a warning disappears<span>,</span> what changed?</h1>
+    <p class="lede">
+      A developer can fix a problem or remove the page where it appeared. Both make the warning
+      disappear. AIHPRA compares the underlying responses to tell those outcomes apart.
+    </p>
+    <p class="byline">
+      <strong>Harsha S. Malepati</strong> &nbsp;·&nbsp; First author and presenter &nbsp;·&nbsp;
+      HITS, Chennai
+    </p>
+    <div class="paper-links">
+      <a class="study-button" href="https://aihpra.pages.dev/#report">Try the sample report</a
+      ><a href="#watch">Watch the 3-minute walkthrough ↓</a>
+    </div>
+  </div>
+  <section class="study-block" aria-labelledby="method">
+    <p class="eyebrow">01 &nbsp; / &nbsp; Method</p>
+    <h2 id="method">Follow a finding across releases</h2>
+    <p>
+      In the fictional Lumen Library, the account page initially loads without a script policy.
+      After an update, the same address returns a missing-page message. A comparison of warning
+      counts alone would suggest an improvement.
+    </p>
+    <ol class="method-path">
+      <li>
+        <small>01 &nbsp; Capture</small><strong>Record each response</strong
+        ><span>Keep the page, origin and available evidence with the observation.</span>
+      </li>
+      <li>
+        <small>02 &nbsp; Compare</small><strong>Check the scope</strong
+        ><span>Can the same property be evaluated in both releases?</span>
+      </li>
+      <li>
+        <small>03 &nbsp; Decide</small><strong>Leave it unverified</strong
+        ><span>The original page is unavailable. A reviewer needs more evidence.</span>
+      </li>
+    </ol>
+    <p>
+      Halluscope checks a claim against a recorded outcome and its scope. A matching claim says what
+      the record supports. It cannot certify the underlying website.
+    </p>
+  </section>
+  <section class="study-block" aria-labelledby="paper">
+    <p class="eyebrow">02 &nbsp; / &nbsp; Conference study</p>
+    <h2 id="paper">What happened in 45 comparisons?</h2>
+    <p>
+      We compared constructed response pairs with known outcomes. The system recognized
+      <strong>8 of 9</strong> genuine repairs. It marked <strong>0 of 36</strong> other pairs as
+      fixed.
+    </p>
+    <figure class="study-bars">
+      <figcaption>Why the system deferred 20 decisions</figcaption>
+      <div><span>Missing route</span><i class="bar-nine"></i><b>9</b></div>
+      <div><span>Partial capture</span><i class="bar-nine"></i><b>9</b></div>
+      <div><span>Changed origin</span><i class="bar-two"></i><b>2</b></div>
+    </figure>
+    <p>
+      One of those 20 deferred cases was a genuine repair. The move from HTTP to HTTPS changed the
+      origin, so the method could not confirm it. These small, controlled counts do not establish
+      performance on other applications.
+    </p>
+    <div class="citation">
+      <p class="eyebrow">ICSACS 2026 &nbsp; / &nbsp; Paper 246</p>
+      <h3>AIHPRA: Evidence-Led Multi-Agent Assessment for Web Application Security</h3>
+      <p>Harsha S. Malepati, Sayed K. Musharaf, Sameer Basha, Saifullah A and P. Aileen Chris</p>
+      <p>
+        Presented at the International Conference on Secure Automation, Cognitive Systems and Smart
+        Technologies, 18 December 2026. Accepted for the proceedings, publication pending.
+      </p>
+    </div>
+  </section>
+  <section class="study-block" aria-labelledby="watch">
+    <p class="eyebrow">03 &nbsp; / &nbsp; Walkthrough</p>
+    <h2 id="watch">A missing page and a real fix</h2>
+    <p>
+      Follow two examples from the sample report. This three-minute illustrated walkthrough uses
+      synthetic narration and includes captions.
+    </p>
+    <video
+      controls
+      preload="none"
+      playsinline
+      width="1280"
+      height="720"
+      poster="../docs/walkthrough.png"
+      aria-label="AIHPRA release comparison walkthrough"
+    >
+      <source src="../docs/walkthrough.mp4" type="video/mp4" />
+      <track kind="captions" srclang="en" label="English" src="../docs/walkthrough.vtt" />
+    </video>
+    <details class="transcript">
+      <summary>Read the transcript</summary>
+      <p>
+        <strong>Did the fix work?</strong> A warning disappears after a website update. Did the
+        developer fix it? The same thing happens when the page itself disappears. This walkthrough
+        follows one example through the AIHPRA sample report.
+      </p>
+      <p>
+        <strong>Meet Lumen Library</strong> Open the sample report. Lumen Library is a fictional
+        website. Choose Before, then open the account page finding. The page loaded, but its
+        response lacked a script policy.
+      </p>
+      <p>
+        <strong>The page goes missing</strong> Now choose After. This time the account page is
+        missing. The earlier warning is gone. So is the evidence needed to check it. AIHPRA leaves
+        the finding open, marked unverified.
+      </p>
+      <p>
+        <strong>What a fix looks like</strong> Compare the catalogue finding. Here, the same page is
+        available twice. The revised response tells browsers to block framing by other sites. The
+        sample marks this finding resolved. The evidence supports that change.
+      </p>
+      <p>
+        <strong>From observation to decision</strong> The browser demo reviews the HTML or response
+        headers you supply. The comparison asks whether the evidence describes the same page and
+        scope. Incomplete evidence leaves a question for a person to review.
+      </p>
+      <p>
+        <strong>What Halluscope checks</strong> In Halluscope, compare an example claim with its
+        recorded outcome. Try the opposite claim. The verdict changes when the statement changes.
+        This checks consistency with a record. It cannot certify the website.
+      </p>
+      <p>
+        <strong>How the method performed</strong> The conference study used forty-five constructed
+        pairs of responses. The method identified eight of nine repairs in that set. It marked none
+        of the other thirty-six pairs as fixed.
+      </p>
+      <p>
+        <strong>Twenty decisions deferred</strong> Twenty comparisons lacked comparable evidence,
+        including one genuine repair. Nine had missing pages, nine had incomplete responses, and two
+        changed origin. Deferring a decision protects against false confidence but costs review
+        time.
+      </p>
+      <p>
+        <strong>What should we check first?</strong> A separate pilot compared two ways to
+        prioritize evidence under a budget. On two hundred held-out synthetic cases, the learned
+        fixed order did better. The adaptive strategy did not always help. Independent evaluation
+        remains open.
+      </p>
+      <p>
+        <strong>Can reviewers decide faster?</strong> Could showing why evidence was missing help a
+        reviewer prioritize their work? A future study could compare review time and mistakes on
+        unseen examples. Explore the sample report and the research notes at the project website.
+      </p>
+    </details>
+  </section>
+  <section class="study-block" aria-labelledby="pilot">
+    <p class="eyebrow">04 &nbsp; / &nbsp; Separate research extension</p>
+    <h2 id="pilot">Which evidence should we review first?</h2>
+    <p>
+      In a later pilot, I compared review strategies on 1,200 synthetic cases. On the primary
+      200-case test, a fixed order learned from the training data had lower weighted loss than an
+      adaptive strategy. The ranking varied across splits. The costs were modeling assumptions, so
+      this result needs independent evaluation.
+    </p>
+    <p>
+      <strong>Next question</strong> &nbsp; Can showing why a comparison was deferred help reviewers
+      make fewer errors or reach a decision faster? A future study could measure both on unseen
+      cases.
+    </p>
+  </section>
+  <section class="study-block" aria-labelledby="author">
+    <p class="eyebrow">05 &nbsp; / &nbsp; Researcher</p>
+    <h2 id="author">My contribution</h2>
+    <p>
+      I’m Harsha S. Malepati, a final-year Computer Science and Engineering student specializing in
+      Cyber Security at Hindustan Institute of Technology and Science, Chennai. For my final-year
+      project, I studied how missing routes, incomplete responses and changes of origin affect
+      repair decisions. I presented our coauthored paper at ICSACS 2026.
+    </p>
+    <p>
+      The browser demo illustrates the idea with a sample report. The research repository contains
+      the comparison tests, benchmark data, source acknowledgments and a record of AI assistance in
+      implementation, evaluation and documentation.
+    </p>
+    <div class="paper-links">
+      <a href="https://github.com/harshacreate/AIHPRA" rel="noreferrer">Code and results ↗</a>
+      <a
+        href="https://github.com/harshacreate/AIHPRA/blob/main/CONTRIBUTION_REGISTER.md"
+        rel="noreferrer"
+        >Contribution register ↗</a
+      >
+      <a href="https://www.linkedin.com/in/harshamalepati/" rel="noreferrer">LinkedIn ↗</a>
+    </div>
+  </section>
+</article>
+</main>
+  <footer><div class="wrap"><strong>AIHPRA <span aria-hidden="true">/</span> Web application security</strong><nav aria-label="More work"><a href="../">Portfolio</a><a href="https://aihpra.pages.dev/#report">Sample report</a><a href="https://github.com/harshacreate/AIHPRA/blob/main/RESEARCH_NOTE.md">Research note</a></nav></div></footer>
+  </body></html>
