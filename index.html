@@ -95,13 +95,42 @@
     @media (max-width: 860px) { .hero { grid-template-columns: 1fr; gap: 24px; } .hero-note { max-width: 560px; } .section-head { align-items: start; flex-direction: column; } .section-head p { text-align: left; } .project-card.is-left { transform: translate3d(calc(-50% - 260px), -50%, -80px) rotateY(32deg) scale(.78); } .project-card.is-right { transform: translate3d(calc(-50% + 260px), -50%, -80px) rotateY(-32deg) scale(.78); } }
     @media (max-width: 620px) { .shell { width: min(100% - 24px, 520px); } .nav-links { display: none; } .theme-picker button { padding: 6px 8px; } .hero { padding-top: 58px; } .reel { min-height: 600px; } .stage { height: 550px; } .project-card { height: 520px; border-radius: 23px; } .card-image { height: 225px; } .card-body { min-height: 295px; padding: 20px; } .card-body h3 { font-size: 1.72rem; } .project-card.is-left, .project-card.is-right, .project-card.is-far-left, .project-card.is-far-right { opacity: 0; pointer-events: none; transform: translate3d(-50%, -50%, -150px) scale(.7); } .below { grid-template-columns: 1fr; } .footer-row { align-items: flex-start; flex-direction: column; } }
     @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; } }
+    .paper { display:grid; grid-template-columns:minmax(0, .87fr) minmax(0,1.13fr); gap:clamp(24px,4vw,58px); align-items:start; border-top:1px solid var(--line); padding-block:54px; scroll-margin-top:70px }
+    .paper figure { margin:0 }
+    .paper video { width:100%; height:auto; display:block; border-radius:16px }
+    .paper figcaption { color:var(--muted); margin:12px 0; font-size:.91rem }
+    .paper summary { cursor:pointer; font-weight:650 }
+    .paper h2 { line-height:1.07; margin:.65rem 0 1rem; font-size:clamp(2rem,4.1vw,3.7rem) }
+    .paper p:not(.eyebrow) { line-height:1.65; color:var(--muted) }
+    .paper strong { color:var(--text); display:block }
+    .paper a,.hero-note a { color:var(--accent); text-underline-offset:.22em }
+    @media(max-width:800px){ .paper { grid-template-columns:1fr } }
+    .reel { overflow:clip; }
+    .project-card[hidden]{display:none}
+    .paper summary {min-height:40px}
+    @media(max-width:870px){.nav-links{display:none}}
+    @media(max-width:540px){
+      .nav {gap:.5rem}
+      .nav .brand span:last-child {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+      .theme-picker {gap:2px}
+      .reel {min-height:634px}
+      .stage {height:596px}
+      .project-card {width:calc(100% - 28px);height:542px}
+      .card-image {height:178px}
+      .card-body {min-height:340px;padding:16px}
+      .progress button {width:16px}
+      .progress button[aria-current="true"]{width:28px}
+      .reel-controls {gap:6px}
+      .hero h1{font-size:2.8rem}
+      .paper video{min-width:0}
+    }
   </style>
 </head>
 <body>
   <header class="topbar">
     <nav class="shell nav" aria-label="Main navigation">
       <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">H</span><span>Harsha Malepati</span></a>
-      <div class="nav-links"><a href="#projects">Projects</a><a href="#about">About</a><a href="#contact">Contact</a></div>
+      <div class="nav-links"><a href="#research">Research</a><a href="#projects">Projects</a><a href="#about">About</a><a href="#contact">Contact</a></div>
       <div class="theme-picker" aria-label="Choose a theme">
         <button type="button" data-theme-choice="midnight" aria-pressed="true">Night</button>
         <button type="button" data-theme-choice="snow" aria-pressed="false">Snow</button>
@@ -115,19 +144,19 @@
     <section class="shell hero" id="about">
       <div>
         <p class="eyebrow">Computer science and cybersecurity</p>
-        <h1>Projects that make security easier to understand.</h1>
-        <p class="hero-copy">I am Harsha, a Computer Science and Engineering student at Hindustan Institute of Technology and Science in Chennai. I build small tools, test real ideas, and explain what the results mean.</p>
+        <h1>Did the fix work?</h1>
+        <p class="hero-copy">I’m Harsha S. Malepati, a final-year Cyber Security student at Hindustan Institute of Technology and Science, Chennai. I built AIHPRA to study what happens when a web security warning disappears after a release.</p>
       </div>
       <aside class="hero-note">
-        <strong>Use the project reel</strong>
-        <p>Swipe, use the arrow keys, or choose a theme. Open a project to see its code and results.</p>
+        <strong>ICSACS 2026 · Paper 246</strong>
+        <p>First author and presenter. Accepted for the proceedings, publication pending.</p><p style="margin-top:1rem"><a href="#research">Watch the walkthrough ↓</a> · <a href="https://aihpra.pages.dev/#report">Try the sample</a></p>
       </aside>
     </section>
 
     <section class="shell reel-section" id="projects" aria-labelledby="projects-title">
       <div class="section-head">
-        <div><p class="eyebrow">Pinned projects</p><h2 id="projects-title">A closer look</h2></div>
-        <p>Five projects from security testing, detection engineering, and applied machine learning.</p>
+        <div><p class="eyebrow">Selected projects</p><h2 id="projects-title">A closer look</h2></div>
+        <p>Six projects in web security, alert triage and applied machine learning.</p>
       </div>
       <div class="reel" id="reel" tabindex="0" aria-label="Project reel. Use left and right arrow keys to change project.">
         <div class="stage" id="stage"></div>
@@ -140,6 +169,33 @@
       <p class="helper" id="status" aria-live="polite"></p>
     </section>
 
+    <section class="shell paper" id="research" aria-labelledby="research-title">
+      <div>
+        <p class="eyebrow">Research · ICSACS 2026</p>
+        <h2 id="research-title">When a warning disappears</h2>
+        <p>A missing page can make a warning disappear without confirming a fix. In 45 constructed comparisons, AIHPRA identified 8 of 9 repairs. It marked none of the other 36 cases fixed and deferred 20 decisions, including one genuine repair.</p>
+        <p><strong>AIHPRA: Evidence-Led Multi-Agent Assessment for Web Application Security</strong></p>
+        <p><a href="https://github.com/harshacreate/AIHPRA/blob/main/RESEARCH_NOTE.md">Methods, authors and limitations ↗</a></p>
+      </div>
+      <figure>
+        <video controls preload="none" playsinline width="1280" height="720" poster="docs/walkthrough.png" aria-label="AIHPRA illustrated release comparison">
+          <source src="docs/walkthrough.mp4" type="video/mp4">
+          <track kind="captions" srclang="en" label="English" src="docs/walkthrough.vtt">
+        </video>
+        <figcaption>Three-minute illustrated demo · Synthetic narration · English captions</figcaption>
+        <details><summary>Read the transcript</summary><p><strong>Did the fix work?</strong> A warning disappears after a website update. Did the developer fix it? The same thing happens when the page itself disappears. This walkthrough follows one example through the AIHPRA sample report.</p>
+<p><strong>Meet Lumen Library</strong> Open the sample report. Lumen Library is a fictional website. Choose Before, then open the account page finding. The page loaded, but its response lacked a script policy.</p>
+<p><strong>The page goes missing</strong> Now choose After. This time the account page is missing. The earlier warning is gone. So is the evidence needed to check it. AIHPRA leaves the finding open, marked unverified.</p>
+<p><strong>What a fix looks like</strong> Compare the catalogue finding. Here, the same page is available twice. The revised response tells browsers to block framing by other sites. The sample marks this finding resolved. The evidence supports that change.</p>
+<p><strong>From observation to decision</strong> The browser demo reviews the HTML or response headers you supply. The comparison asks whether the evidence describes the same page and scope. Incomplete evidence leaves a question for a person to review.</p>
+<p><strong>What Halluscope checks</strong> In Halluscope, compare an example claim with its recorded outcome. Try the opposite claim. The verdict changes when the statement changes. This checks consistency with a record. It cannot certify the website.</p>
+<p><strong>How the method performed</strong> The conference study used forty-five constructed pairs of responses. The method identified eight of nine repairs in that set. It marked none of the other thirty-six pairs as fixed.</p>
+<p><strong>Twenty decisions deferred</strong> Twenty comparisons lacked comparable evidence, including one genuine repair. Nine had missing pages, nine had incomplete responses, and two changed origin. Deferring a decision protects against false confidence but costs review time.</p>
+<p><strong>What should we check first?</strong> A separate pilot compared two ways to prioritize evidence under a budget. On two hundred held-out synthetic cases, the learned fixed order did better. The adaptive strategy did not always help. Independent evaluation remains open.</p>
+<p><strong>Can reviewers decide faster?</strong> Could showing why evidence was missing help a reviewer prioritize their work? A future study could compare review time and mistakes on unseen examples. Explore the sample report and the research notes at the project website.</p></details>
+      </figure>
+    </section>
+
     <section class="shell below" aria-label="More information">
       <article class="info-panel"><h3>How I work</h3><p>I start with a clear question, build a small test, and write down the limits of the result.</p></article>
       <article class="info-panel"><h3>Tools I use</h3><p>Python, Flask, FastAPI, machine learning, MITRE ATT&amp;CK, and secure API design.</p></article>
@@ -147,15 +203,16 @@
     </section>
   </main>
 
-  <footer id="contact"><div class="shell footer-row"><span>Harsha Malepati</span><div class="footer-links"><a href="https://github.com/harshacreate">GitHub</a><a href="https://www.linkedin.com/in/harsha-malepati-b2574a28a/">LinkedIn</a><a href="mailto:harshamalepati2006@gmail.com">Email</a></div></div></footer>
+  <footer id="contact"><div class="shell footer-row"><span>Harsha Malepati</span><div class="footer-links"><a href="https://github.com/harshacreate">GitHub</a><a href="https://www.linkedin.com/in/harshamalepati/">LinkedIn</a><a href="mailto:harshamalepati2006@gmail.com">Email</a></div></div></footer>
 
   <script>
     const projects = [
-      { name: "CryptoGuard", type: "Security workbench", image: "https://raw.githubusercontent.com/harshacreate/CryptoGuard/main/docs/screenshots/01-hero.png", alt: "CryptoGuard security workbench", text: "Checks password strength, creates passwords, encrypts files, and compares password storage methods.", tags: ["Cryptography", "Python", "Flask"], repo: "https://github.com/harshacreate/CryptoGuard" },
-      { name: "PhishLens", type: "Phishing checks", image: "https://raw.githubusercontent.com/harshacreate/PhishLens/main/docs/screenshots/02-phishing-verdict.png", alt: "PhishLens phishing result", text: "Checks links and email text for signs of phishing. It explains why a message may be unsafe.", tags: ["Phishing detection", "Machine learning", "Python"], repo: "https://github.com/harshacreate/PhishLens" },
-      { name: "ThreatScope", type: "Detection engineering", image: "https://raw.githubusercontent.com/harshacreate/ThreatScope/main/docs/screenshots/01-soc-overview.png", alt: "ThreatScope security console", text: "Reads sample logs and network traffic to find signs of attacks and link alerts to MITRE ATT&CK.", tags: ["Detection", "MITRE ATT&CK", "Python"], repo: "https://github.com/harshacreate/ThreatScope" },
+      { name: "AIHPRA", type: "Final-year research", image: "https://raw.githubusercontent.com/harshacreate/AIHPRA/main/docs/screenshots/release-comparison.png", alt: "Release comparison with a confirmed change and findings needing review", text: "Compares two releases and keeps a finding open if the original page disappears. Presented at ICSACS 2026.", tags: ["Web security", "Python", "Evidence"], repo: "https://github.com/harshacreate/AIHPRA" },
+      { name: "PhishLens", type: "Phishing checks", image: "https://raw.githubusercontent.com/harshacreate/PhishLens/main/docs/screenshots/02-phishing-verdict.png", alt: "PhishLens phishing result", text: "On 66,284 links, adding rules to the model caught 486 more phishing domains and generated 63 more false alerts.", tags: ["Phishing detection", "Machine learning", "Python"], repo: "https://github.com/harshacreate/PhishLens" },
+      { name: "ThreatScope", type: "Detection engineering", image: "https://raw.githubusercontent.com/harshacreate/ThreatScope/main/docs/screenshots/01-soc-overview.png", alt: "ThreatScope security console", text: "Traces alerts to events. A public Windows log exposed a missed PowerShell incident caused by an exact text match.", tags: ["Detection", "MITRE ATT&CK", "Python"], repo: "https://github.com/harshacreate/ThreatScope" },
       { name: "AuthMatrix-Veritas", type: "API security", image: "https://raw.githubusercontent.com/harshacreate/AuthMatrix-Veritas/main/docs/screenshots/dashboard.jpg", alt: "AuthMatrix API security workbench", text: "Tests API access rules with vulnerable, fixed, and deny-all sample services.", tags: ["API security", "Authorization", "FastAPI"], repo: "https://github.com/harshacreate/AuthMatrix-Veritas" },
-      { name: "NeuralEdge-IDS", type: "IoT security", image: "https://raw.githubusercontent.com/harshacreate/NeuralEdge-IDS/main/docs/screenshots/dashboard.jpg", alt: "NeuralEdge intrusion detection dashboard", text: "Compares two ways to train a small IoT threat detector with sample network traffic.", tags: ["IoT security", "Federated learning", "Python"], repo: "https://github.com/harshacreate/NeuralEdge-IDS" }
+      { name: "NeuralEdge-IDS", type: "IoT security", image: "https://raw.githubusercontent.com/harshacreate/NeuralEdge-IDS/main/docs/screenshots/dashboard.jpg", alt: "NeuralEdge intrusion detection dashboard", text: "Compares two ways to train a small IoT threat detector with sample network traffic.", tags: ["IoT security", "Federated learning", "Python"], repo: "https://github.com/harshacreate/NeuralEdge-IDS" },
+      { name: "CryptoGuard", type: "Security workbench", image: "https://raw.githubusercontent.com/harshacreate/CryptoGuard/main/docs/screenshots/01-hero.png", alt: "CryptoGuard security workbench", text: "Checks password strength, creates passwords, encrypts files, and compares password storage methods.", tags: ["Cryptography", "Python", "Flask"], repo: "https://github.com/harshacreate/CryptoGuard" },
     ];
 
     const stage = document.querySelector("#stage");
@@ -188,7 +245,9 @@
         else if (delta === 1) card.classList.add("is-right");
         else if (delta === projects.length - 1) card.classList.add("is-left");
         else if (delta === 2) card.classList.add("is-far-right");
-        else card.classList.add("is-far-left");
+        else if (delta === projects.length - 2) card.classList.add("is-far-left");
+        card.hidden = delta > 2 && delta < projects.length - 2;
+        card.inert = delta !== 0;
         card.setAttribute("aria-hidden", delta === 0 ? "false" : "true");
       });
       [...progress.children].forEach((dot, index) => dot.setAttribute("aria-current", index === active ? "true" : "false"));

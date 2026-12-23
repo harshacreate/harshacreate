@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+A warning disappears after a website update. Did the developer fix it?
+
+00:00:06.000 --> 00:00:12.000
+The same thing happens when the page itself disappears.
+
+00:00:12.000 --> 00:00:18.000
+This walkthrough follows one example through the AIHPRA sample report.
+
+00:00:18.000 --> 00:00:24.000
+Open the sample report. Lumen Library is a fictional website.
+
+00:00:24.000 --> 00:00:30.000
+Choose Before, then open the account page finding.
+
+00:00:30.000 --> 00:00:36.000
+The page loaded, but its response lacked a script policy.
+
+00:00:36.000 --> 00:00:42.000
+Now choose After. This time the account page is missing.
+
+00:00:42.000 --> 00:00:48.000
+The earlier warning is gone. So is the evidence needed to check it.
+
+00:00:48.000 --> 00:00:54.000
+AIHPRA leaves the finding open, marked unverified.
+
+00:00:54.000 --> 00:01:00.000
+Compare the catalogue finding. Here, the same page is available twice.
+
+00:01:00.000 --> 00:01:06.000
+The revised response tells browsers to block framing by other sites.
+
+00:01:06.000 --> 00:01:12.000
+The sample marks this finding resolved. The evidence supports that change.
+
+00:01:12.000 --> 00:01:18.000
+The browser demo reviews the HTML or response headers you supply.
+
+00:01:18.000 --> 00:01:24.000
+The comparison asks whether the evidence describes the same page and scope.
+
+00:01:24.000 --> 00:01:30.000
+Incomplete evidence leaves a question for a person to review.
+
+00:01:30.000 --> 00:01:36.000
+In Halluscope, compare an example claim with its recorded outcome.
+
+00:01:36.000 --> 00:01:42.000
+Try the opposite claim. The verdict changes when the statement changes.
+
+00:01:42.000 --> 00:01:48.000
+This checks consistency with a record. It cannot certify the website.
+
+00:01:48.000 --> 00:01:54.000
+The conference study used forty-five constructed pairs of responses.
+
+00:01:54.000 --> 00:02:00.000
+The method identified eight of nine repairs in that set.
+
+00:02:00.000 --> 00:02:06.000
+It marked none of the other thirty-six pairs as fixed.
+
+00:02:06.000 --> 00:02:12.000
+Twenty comparisons lacked comparable evidence, including one genuine repair.
+
+00:02:12.000 --> 00:02:18.000
+Nine had missing pages, nine had incomplete responses, and two changed origin.
+
+00:02:18.000 --> 00:02:24.000
+Deferring a decision protects against false confidence but costs review time.
+
+00:02:24.000 --> 00:02:30.000
+A separate pilot compared two ways to prioritize evidence under a budget.
+
+00:02:30.000 --> 00:02:36.000
+On two hundred held-out synthetic cases, the learned fixed order did better.
+
+00:02:36.000 --> 00:02:42.000
+The adaptive strategy did not always help. Independent evaluation remains open.
+
+00:02:42.000 --> 00:02:48.000
+Could showing why evidence was missing help a reviewer prioritize their work?
+
+00:02:48.000 --> 00:02:54.000
+A future study could compare review time and mistakes on unseen examples.
+
+00:02:54.000 --> 00:03:00.000
+Explore the sample report and the research notes at the project website.
