@@ -18,7 +18,7 @@ Security projects
 - [AIHPRA Agent Security Auditor](https://github.com/harshacreate/AIHPRA-Agent-Security-Auditor) checks sanitized action records for approval mismatches and excess permissions. Its fictional example and offline tests show the findings and limitations.
 
 - [PhishLens](https://github.com/harshacreate/PhishLens) explains which parts of a link or email suggest phishing. In a [66,284-link evaluation](https://github.com/harshacreate/PhishLens/blob/main/docs/REAL_DATA.md), adding rules to the model caught 486 more phishing domains and generated 63 more false alerts.
-- [ThreatScope](https://github.com/harshacreate/ThreatScope) traces alerts to the original log entries. I used a public sample of 2,067 Windows events to investigate a missed alert caused by an exact text match.
+- [ThreatScope](https://github.com/harshacreate/ThreatScope) traces alerts to the original log entries. In a [public sample of 2,067 Windows events](https://github.com/harshacreate/ThreatScope/blob/main/docs/REAL_DATA.md), a rule that required an exact text match missed the only known PowerShell incident.
 - [AuthMatrix-Veritas](https://github.com/harshacreate/AuthMatrix-Veritas) checks whether sample APIs allow valid requests and reject unauthorized ones.
 - [NeuralEdge-IDS](https://github.com/harshacreate/NeuralEdge-IDS) compares centralized and federated training on simulated device traffic.
 - [CryptoGuard](https://github.com/harshacreate/CryptoGuard) checks password strength and encrypts files locally.
