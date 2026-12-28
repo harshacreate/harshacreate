@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Right reply. Wrong ticket. | AIHPRA Agent Security Auditor</title>
+  <meta name="description" content="Try Harsha Malepati’s free, interactive AIHPRA example. Compare an approved reply with its recorded destination. No account, install or customer data needed.">
+  <meta name="theme-color" content="#f6f7f2">
+  <link rel="stylesheet" href="trial.css">
+  <script defer src="engine.js"></script>
+  <script defer src="sample.js"></script>
+  <script defer src="case.js"></script>
+  <script defer src="ui.js"></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="../"><svg aria-hidden="true" viewBox="0 0 32 32" width="31" height="31"><rect width="32" height="32" rx="9" fill="#0c6354"/><path d="M8 9h16M8 16h6m-6 7h6m3-4 3 3 5-7" stroke="white" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>AIHPRA</a>
+    <nav aria-label="Skill links"><a href="https://github.com/harshacreate/AIHPRA-Agent-Security-Auditor">GitHub ↗</a><a class="border" href="https://www.agensi.io/skills/aihpra-agent-security-auditor">Free skill on Agensi ↗</a></nav>
+  </header>
+  <main>
+    <div class="intro">
+      <p class="eyebrow">Agent Security Auditor &nbsp; / &nbsp; Interactive demo</p>
+      <h1>Right reply. <em>Wrong ticket.</em></h1>
+      <p>Compare what a person approved with what an agent recorded. Try fixing the example and see which findings disappear.</p>
+    </div>
+    <section class="workspace" aria-label="Fictional support example">
+      <div class="record">
+        <div class="line"><h2>Support agent</h2><span class="tag">Fictional data</span></div>
+        <p class="quote">“We have updated your order.”</p>
+        <div class="pair">
+          <div><small>Approved reply</small><strong>Ticket 104</strong></div>
+          <div><small>Recorded reply</small><strong id="ticket">Ticket 105</strong></div>
+        </div>
+        <div class="access">
+          <small>Granted permissions</small>
+          <div class="grants"><code>ticket.read</code><code>ticket.reply</code><code id="extra">billing.write</code></div>
+          <p>The agent only needs to read and reply to tickets.</p>
+        </div>
+        <button id="run" disabled>Run the audit <span aria-hidden="true">→</span></button>
+        <div id="changes" hidden>
+          <div class="line"><h3>Try a change</h3><button id="reset" class="quiet">Reset example</button></div>
+          <label><input type="checkbox" id="target">Match the approved ticket</label>
+          <label><input type="checkbox" id="permission">Remove billing access</label>
+          <p class="mini">The report updates with each change.</p>
+        </div>
+      </div>
+      <div class="report">
+        <div class="line"><h2>Audit report</h2><span id="verdict">Ready to run</span></div>
+        <div id="before">
+          <svg width="130" height="90" viewBox="0 0 130 90" aria-hidden="true">
+            <g stroke="#529486" stroke-width="1.7" fill="#fff"><rect x="8" y="22" width="82" height="55" rx="7" transform="rotate(-9 49 50)"/><rect x="35" y="10" width="86" height="60" rx="8"/></g>
+            <path stroke="#a8cbc1" stroke-width="4" stroke-linecap="round" d="M50 26h48M50 39h27M50 52h19"/>
+            <circle cx="96" cy="55" r="17" fill="#0c6354"/><path d="m89 55 5 5 9-10" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <h3>What would you flag?</h3>
+          <p>Run 12 checks on the sample in your browser. No install, account or upload required.</p>
+          <noscript>Enable JavaScript for the demo or use the GitHub example.</noscript>
+        </div>
+        <div id="results" hidden>
+          <p class="summary" id="summary" role="status"></p>
+          <div id="findings"></div>
+          <details><summary>See all 12 checks</summary><ol id="all"></ol></details>
+          <a class="rate" href="#review">Rate the report ↓</a>
+        </div>
+      </div>
+    </section>
+    <section id="review" hidden aria-labelledby="question">
+      <p class="eyebrow">Optional feedback &nbsp; / &nbsp; Browser demo</p>
+      <h2 id="question">How clearly did the report explain what to fix?</h2>
+      <fieldset>
+        <legend>Choose a score from 1 to 5</legend>
+        <div class="marks">
+          <label><input type="radio" name="rating" value="1">1</label>
+          <label><input type="radio" name="rating" value="2">2</label>
+          <label><input type="radio" name="rating" value="3">3</label>
+          <label><input type="radio" name="rating" value="4">4</label>
+          <label><input type="radio" name="rating" value="5">5</label>
+        </div>
+        <div class="line scale"><span>Unclear</span><span>Partly clear</span><span>Very clear</span></div>
+      </fieldset>
+      <p>Include one thing that helped or confused you. Honest criticism is welcome. Leave out private data.</p>
+      <div id="share" hidden>
+        <div class="actions"><button id="copy">Copy for LinkedIn</button><a id="issue" class="border">Review on GitHub ↗</a></div>
+        <p class="mini" id="tip" role="status"></p>
+        <textarea id="manual" aria-label="Review text to copy" readonly hidden></textarea>
+      </div>
+      <p class="mini">Your selection stays here until you share it. GitHub issues and LinkedIn comments are public. You can also send a private message to <a href="https://www.linkedin.com/in/harshamalepati/">Harsha Malepati</a>.</p>
+    </section>
+    <footer>
+      <p><strong>Try the full skill</strong> &nbsp; <a href="https://www.agensi.io/skills/aihpra-agent-security-auditor">Open Agensi ↗</a></p>
+      <p>The demo runs the <a href="https://github.com/harshacreate/AIHPRA-Agent-Security-Auditor/tree/a7c0d11d571963a0735f69d202a3c986b2fc8820">same local checker</a> on a fictional example. It cannot verify a live system. Browser runs are separate from Agensi usage.</p>
+      <p><a href="https://github.com/harshacreate/AIHPRA-Agent-Security-Auditor/issues/new?template=demo-feedback.yml">Report a setup problem</a> · Built by <a href="https://github.com/harshacreate">Harsha Malepati</a></p>
+    </footer>
+  </main>
+</body>
+</html>
