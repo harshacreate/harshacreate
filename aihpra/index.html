@@ -163,16 +163,25 @@
     <p class="eyebrow">04 &nbsp; / &nbsp; Separate research extension</p>
     <h2 id="pilot">Which evidence should we review first?</h2>
     <p>
-      In a later pilot, I compared review strategies on 1,200 synthetic cases. On the primary
-      200-case test, a fixed order learned from the training data had lower weighted loss than an
-      adaptive strategy. The ranking varied across splits. The costs were modeling assumptions, so
-      this result needs independent evaluation.
+      A later pilot compared two ways to check evidence on 1,200 synthetic cases. On the main
+      200-case test, a fixed order learned from training data made no wrong decisions and deferred
+      three cases. An adaptive strategy made one wrong decision and deferred twelve.
+    </p>
+    <p>
+      How much should a mistake cost compared with deferring a decision? At the original penalty
+      of 12, the adaptive strategy had lower loss on <strong>3 of 5</strong> test splits.
+      At a penalty of 5, it had lower loss on <strong>1 of 5</strong>. This exploratory calculation
+      reuses the same decisions. The splits overlap, and neither penalty measures real-world cost.
     </p>
     <p>
       <strong>Next question</strong> &nbsp; Can showing why a comparison was deferred help reviewers
       make fewer errors or reach a decision faster? A future study could measure both on unseen
       cases.
     </p>
+    <div class="paper-links">
+      <a href="review-order.pdf">Read the one-page analysis (PDF)</a>
+      <a href="https://github.com/harshacreate/harshacreate/blob/main/aihpra/check_results.py">Recalculate the results (Python)</a>
+    </div>
   </section>
   <section class="study-block" aria-labelledby="author">
     <p class="eyebrow">05 &nbsp; / &nbsp; Researcher</p>
