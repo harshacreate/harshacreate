@@ -15,7 +15,7 @@ I presented **AIHPRA: Evidence-Led Multi-Agent Assessment for Web Application Se
 Security projects
 -----------------
 
-- [AIHPRA Agent Security Auditor](https://github.com/harshacreate/AIHPRA-Agent-Security-Auditor) · I built a free agent skill that checks whether a recorded action matches what a person approved. [Try the fictional support ticket on Agensi](https://www.agensi.io/skills/aihpra-agent-security-auditor). Could you tell what to fix from the report? [Send me feedback](https://github.com/harshacreate/AIHPRA-Agent-Security-Auditor/issues/new?template=demo-feedback.yml).
+- [AIHPRA Agent Security Auditor](https://github.com/harshacreate/AIHPRA-Agent-Security-Auditor) · Right reply, wrong ticket. [Try the demo in your browser](https://harshacreate.github.io/harshacreate/agent-auditor/) without installing anything, or [use the free skill on Agensi](https://www.agensi.io/skills/aihpra-agent-security-auditor). Can you tell what to fix from the report? [Tell me what helped or got in the way](https://github.com/harshacreate/AIHPRA-Agent-Security-Auditor/issues/new?template=demo-feedback.yml).
 
 - [PhishLens](https://github.com/harshacreate/PhishLens) explains which parts of a link or email suggest phishing. In a [66,284-link evaluation](https://github.com/harshacreate/PhishLens/blob/main/docs/REAL_DATA.md), adding rules to the model caught 486 more phishing domains and generated 63 more false alerts.
 - [ThreatScope](https://github.com/harshacreate/ThreatScope) traces alerts to the original log entries. In a [public sample of 2,067 Windows events](https://github.com/harshacreate/ThreatScope/blob/main/docs/REAL_DATA.md), a rule that required an exact text match missed the only known PowerShell incident.
